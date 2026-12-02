@@ -1,0 +1,13 @@
+ipython
+matplotlib
+nltk
+numpy
+openai
+pandas
+python-dotenv
+PyYAML
+scikit-learn
+scipy
+seaborn
+statsmodels
+tiktoken

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Comparison of a Novel Rule-Based Algorithm with the GPT-5.2 Large Language Model for the Identification of Chronic Post-Surgical Pain after Spine Surgery"
+type: software
+authors:
+  - name: "Akash Shanmugam"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - chronic post-surgical pain
+  - clinical text
+  - natural language processing
+  - large language models

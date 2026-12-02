@@ -1,0 +1,29 @@
+source_data:
+  gold_standard: data/gold_standard.csv
+  validation_notes: data/validation_notes.csv
+  preoperative_notes: data/preoperative_notes.csv
+  postoperative_notes: data/postoperative_notes.csv
+  predictor_data: data/predictor_data.csv
+
+analysis_inputs:
+  repeated_language_model_runs: data/analysis_inputs/repeated_language_model_runs.csv
+  substance_use_stress_test_responses: data/analysis_inputs/substance_use_stress_test_responses.csv
+  depression_stress_test_responses: data/analysis_inputs/depression_stress_test_responses.csv
+  social_support_stress_test_responses: data/analysis_inputs/social_support_stress_test_responses.csv
+  reverse_positionality_responses: data/analysis_inputs/reverse_positionality_responses.csv
+  simple_comparison_responses: data/analysis_inputs/simple_comparison_responses.csv
+  language_model_error_review: data/analysis_inputs/language_model_error_review.csv
+  natural_language_processing_error_review: data/analysis_inputs/natural_language_processing_error_review.csv
+  natural_language_processing_notes: data/analysis_inputs/natural_language_processing_notes.csv
+  natural_language_processing_predictions: data/analysis_inputs/natural_language_processing_predictions.csv
+  expanded_natural_language_processing_predictions: data/analysis_inputs/expanded_natural_language_processing_predictions.csv
+  secondary_physician_labels: data/analysis_inputs/secondary_physician_labels.csv
+  prompt_iteration_pattern: data/analysis_inputs/prompt_iteration_{}_responses.csv
+
+outputs:
+  preprocessing: outputs/preprocessing
+  language_model: outputs/language_model
+  figures: outputs/figures
+
+environment:
+  dotenv: .env
